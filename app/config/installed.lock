@@ -1,0 +1,8 @@
+{
+    "framework": "VIVAN",
+    "version": "1.0",
+    "company_name": "Nandini Publication",
+    "database": "nandini_publication",
+    "php_version": "8.5.13",
+    "installed_at": "2026-12-09 12:02:18"
+}

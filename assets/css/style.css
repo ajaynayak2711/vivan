@@ -1,0 +1,155 @@
+:root { 
+    --primary: #0b67b1; 
+    --accent: #ed1c24; 
+    --success: #4db748;
+    --bg-light: #f4f7fa; 
+    --text-dark: #2c3e50; 
+}
+
+body { 
+    font-family: 'Poppins', sans-serif; 
+    background-color: var(--bg-light); 
+    color: var(--text-dark); 
+    overflow-x: hidden; 
+}
+
+/* --- Top Navbar --- */
+.navbar { background: #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.03); padding: 15px 0; }
+.nav-link { font-weight: 500; color: #6c757d !important; margin: 0 5px; border-radius: 8px; transition: 0.3s; padding: 10px 15px !important; }
+.nav-link:hover, .nav-link.active { background: rgba(11, 103, 177, 0.08); color: var(--primary) !important; }
+
+/* --- Stat Cards (from CSS 1) --- */
+.stat-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 25px;
+    border: none;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease;
+}
+.stat-card:hover { transform: translateY(-5px); box-shadow: 0 12px 30px rgba(11,103,177,0.1); }
+.stat-icon {
+    width: 55px; height: 55px;
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px;
+}
+
+/* --- Drill-Down Stepper Styles (from CSS 2) --- */
+.breadcrumb-container {
+    background: #fff;
+    padding: 15px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+.bc-item {
+    color: var(--primary);
+    font-weight: 600;
+    cursor: pointer;
+    padding: 5px 12px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+.bc-item:hover { background: rgba(11, 103, 177, 0.1); }
+.bc-divider { color: #cbd5e1; margin: 0 10px; font-size: 0.8rem; }
+.bc-item.active { color: #64748b; pointer-events: none; }
+
+.step-panel { display: none; }
+.step-panel.active { display: block; animation: fadeIn 0.4s ease-in-out; }
+
+/* --- Selection Cards (from CSS 2) --- */
+.selection-card {
+    background: #fff;
+    border: 2px solid transparent;
+    border-radius: 16px;
+    padding: 25px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+    height: 100%;
+}
+.selection-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(11, 103, 177, 0.15);
+}
+.selection-card .icon-circle {
+    width: 65px; height: 65px;
+    background: rgba(11, 103, 177, 0.08);
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 15px auto;
+    transition: 0.3s;
+}
+.selection-card:hover .icon-circle { background: var(--primary); color: #fff; }
+.selection-card h5 { font-weight: 700; color: var(--text-dark); margin-bottom: 5px; }
+
+/* Standard Number Card variation */
+.std-card { padding: 20px; }
+.std-card h2 { color: var(--primary); font-weight: 800; margin-bottom: 0; }
+
+/* --- Final Step & Forms (from CSS 2) --- */
+.question-card { background: #fff; border-radius: 16px; box-shadow: 0 8px 25px rgba(0,0,0,0.03); padding: 30px; margin-bottom: 25px; }
+.form-control, .form-select { padding: 10px 15px; border-radius: 8px; border: 1px solid #ced4da; }
+.form-control:focus, .form-select:focus { border-color: var(--primary); box-shadow: 0 0 0 0.25rem rgba(11, 103, 177, 0.15); }
+.rich-editor-mock { border: 1px solid #ced4da; border-radius: 8px; min-height: 150px; padding: 15px; background: #fff; }
+.toolbar-mock { border-bottom: 1px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 15px; color: #64748b; font-size: 1.1rem; word-spacing: 15px; }
+
+/* --- Table Styling (Merged) --- */
+.table-wrapper { background: #fff; border-radius: 16px; padding: 25px; box-shadow: 0 8px 25px rgba(0,0,0,0.03); }
+.table thead th { 
+    background: #f8f9fa; /* Kept the slight gray from CSS 2 for better contrast */
+    color: var(--primary); 
+    font-weight: 600; 
+    border-bottom: 2px solid #e2e8f0; 
+    padding: 15px; 
+    font-size: 0.9rem; 
+}
+.table tbody td { 
+    padding: 15px; 
+    vertical-align: middle; 
+    border-bottom: 1px solid #f0f5fa; 
+    font-size: 0.95rem; 
+}
+
+/* --- Buttons (from CSS 1) --- */
+.btn-generate { background: var(--primary); color: #fff; font-weight: 600; padding: 10px 25px; border-radius: 8px; transition: 0.3s; border: none; }
+.btn-generate:hover { background: var(--accent); color: #fff; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(237, 28, 36, 0.2); }
+
+/* --- Animations (from CSS 2) --- */
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(10px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
+.action-icon {
+    color: #6c757d;
+    transition: 0.2s ease-in-out;
+    opacity: 0.6;
+    z-index: 2;
+    text-decoration: none; /* Removes the underline from the link */
+}
+
+.action-icon:hover {
+    opacity: 1;
+    color: var(--primary); 
+    transform: scale(1.1);
+}
+/* Responsive Borders for Admin Profile */
+@media (max-width: 1199.98px) {
+    .profile-wrapper { 
+        border-top: 1px solid #e2e8f0; 
+    }
+}
+@media (min-width: 1200px) {
+    .profile-wrapper .dropdown { 
+        border-left: 1px solid #e2e8f0; 
+    }
+}
